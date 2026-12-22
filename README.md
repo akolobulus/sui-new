@@ -1,4 +1,4 @@
-# 🏥 SuiCare: The Decentralized Health Ecosystem
+# 🏥 SuiCare: The Decentralized Health Ecosyste
 ![SuiCare Banner](Screenshot%202025-12-15%20115815.png)
 
 > **Gamifying Wellness, Securing Medical Records, and Automating Insurance on the Sui Blockchain.**
