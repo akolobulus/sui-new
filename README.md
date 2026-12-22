@@ -19,8 +19,6 @@ In emerging markets, healthcare faces three critical failures:
 
 **SuiCare solves this via a Multi-Role Ecosystem connecting Patients, Doctors, Labs, and Insurers.**
 
----
-
 ## 🚀 Key Features by Role
 
 SuiCare provides tailored portals for every stakeholder in the healthcare journey.
